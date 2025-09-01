@@ -1,0 +1,1 @@
+Subí estos archivos a la raíz del repo y activá GitHub Pages (main / root).
